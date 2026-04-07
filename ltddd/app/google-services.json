@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "892795423060",
+    "project_id": "ltddd-ce4b0",
+    "storage_bucket": "ltddd-ce4b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892795423060:android:6724aea0fdee1c9bc520c1",
+        "android_client_info": {
+          "package_name": "com.example.ltddd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDdViOL3LKQHh7rxvrMwcVma7a0RwZHHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
